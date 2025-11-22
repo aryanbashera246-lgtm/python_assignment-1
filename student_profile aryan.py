@@ -1,4 +1,4 @@
-# Name - aryan singh
+# Name - Aryan singh
 # Roll No - 2501060030
 # Course - BCA
 # Semester - 1st
@@ -121,3 +121,4 @@ if choice == "y" :
 else :
 
     print("profile not saved")
+
